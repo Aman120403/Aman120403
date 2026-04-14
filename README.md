@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **DSA, C++, JavaScript, React.Js, Node.Js**
 
-- 📫 How to reach me **mauryaaman@904463@gmail.com**
+- 📫 How to reach me **amanmaurya@904463@gmail.com**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1s9EP6GPLGyyrvP_uoua82E_elulKae15/view?usp=drivesdk](https://drive.google.com/file/d/1s9EP6GPLGyyrvP_uoua82E_elulKae15/view?usp=drivesdk)
 
