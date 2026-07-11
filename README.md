@@ -13,7 +13,7 @@
 
 - 📫 How to reach me **amanmaurya@904463@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1s9EP6GPLGyyrvP_uoua82E_elulKae15/view?usp=drivesdk](https://drive.google.com/file/d/1s9EP6GPLGyyrvP_uoua82E_elulKae15/view?usp=drivesdk)
+- 📄 Know about my experiences [[https://drive.google.com/file/d/1s9EP6GPLGyyrvP_uoua82E_elulKae15/view?usp=drivesdk](https://drive.google.com/file/d/1go__zg4rYfeAGV91amlhrrF6A82wGape/view?usp=sharing)]
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
